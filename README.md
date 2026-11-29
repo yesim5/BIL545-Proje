@@ -1,4 +1,5 @@
 # BIL545-Proje
+https://drive.google.com/file/d/1r_3Tv9kogOEDNgyd-oGR_U_kuhAEmvK5/view?usp=drivesdk
 https://github.com/Gulbhr/BIL545-Proje
 https://drive.google.com/file/d/1WKKM9puz5fCWXHrPgJyddu_pd76j9isI/view?usp=drivesdk
 BIL545 Proje 1: Orman örtüsü türü sınıflandırması
